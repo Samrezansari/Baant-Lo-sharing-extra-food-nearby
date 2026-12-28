@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block body %}
+<h1>Extra food near you</h1>
+<p>Take what you can use. {{ shared }} plates claimed so far.</p>
+<form class="row"><input name="area" value="{{ area }}" placeholder="Your area" aria-label="Area"><button>Search</button></form>
+{% for f in food %}<article>
+<h2>{{ f.item }}</h2>
+<p>{{ f.plates }} plates in {{ f.area }}, from {{ f.donor }}.<br>Pick up before {{ f.until[11:] }} on {{ f.until[8:10] }}/{{ f.until[5:7] }}.</p>
+<form class="row" method="post" action="/claim/{{ f.id }}"><input name="name" placeholder="Your name" aria-label="Your name" required><button>I'll take it</button></form>
+</article>{% else %}<p>No food listed here right now. Try another area or check again later.</p>{% endfor %}
+{% endblock %}

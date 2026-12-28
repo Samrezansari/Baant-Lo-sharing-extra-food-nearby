@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block body %}
+<h1>It's yours, {{ f.claimed_by }}</h1>
+<p>Call {{ f.donor }} on <a href="tel:{{ f.phone }}">{{ f.phone }}</a> to collect {{ f.item }} from {{ f.area }}.</p>
+<p><a href="/">Back to the list</a></p>{% endblock %}

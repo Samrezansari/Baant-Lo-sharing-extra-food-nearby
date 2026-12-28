@@ -1,0 +1,10 @@
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 Mukta,"Segoe UI",sans-serif;background:#fbfcf8;color:#22291f}
+header{background:#245c3a;padding:14px 20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+header a{color:#fff;text-decoration:none;margin-right:16px}.name{font-size:1.4rem;font-weight:700}
+main,footer{max-width:600px;margin:auto;padding:16px 20px}
+article{border-top:2px dashed #b9c4ad;padding:6px 0 18px}h2{margin-bottom:0}
+input,select,button{font:inherit;padding:9px 11px;border:1px solid #8a9681;border-radius:4px}
+button{background:#f2b63d;border-color:#c78f1f;cursor:pointer}
+.row{display:flex;gap:8px}.row input{flex:1;min-width:0}
+.stack,.stack label{display:flex;flex-direction:column;gap:4px}.stack{gap:14px}
+.note{background:#fff0c9;padding:10px 14px}footer{font-size:.85rem;color:#5d6857}
